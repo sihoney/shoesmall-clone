@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "@/*": ["*"] /* 별칭 */
+    }
+  },
+  "include": ["src"]
+}
